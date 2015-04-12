@@ -23,4 +23,17 @@ A instalação depende da plataforma (Windows ou Linux). Consulte a página 426 
 $ rebar compile
 ```
 
+## Executando a aplicação ppca_soa
+
+**Manualmente**
+
+```
+$ cd ppca_soa
+$ cd ebin
+$ erl
+1> l(ppca_soa).
+2> WebServer = ppca_soa:start().
+3> ppca_soa:start_listen(WebServer, 8080).
+```
+
 
