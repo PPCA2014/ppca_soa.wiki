@@ -1,5 +1,3 @@
-#Getting Started
-
 ## Clonar o projeto github localmente
 
 
