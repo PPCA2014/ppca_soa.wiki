@@ -40,6 +40,7 @@ $ erl
 **Pela linha de comando**
 
 ```
+Linux:
 $ cd ppca_soa
 $ ./start_server.sh
 
