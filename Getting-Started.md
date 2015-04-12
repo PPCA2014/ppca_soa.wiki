@@ -26,15 +26,14 @@ $ rebar compile
 
 ## Executando a aplicação ppca_soa
 
-**Manualmente**
+**erl**
 
 ```
 $ cd ppca_soa
 $ cd ebin
 $ erl
 1> l(ppca_soa).
-2> WebServer = ppca_soa:start().
-3> ppca_soa:start_listen(WebServer, 2301).
+2> WebServer = ppca_soa:start(2301).
 ```
 
 **Pela linha de comando**
