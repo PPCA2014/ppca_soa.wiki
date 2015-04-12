@@ -20,6 +20,7 @@ A instalação depende da plataforma (Windows ou Linux). Consulte a página 426 
 ## Compilando o código fonte com rebar
 
 ```
+$ cd ppca_soa
 $ rebar compile
 ```
 
@@ -33,7 +34,14 @@ $ cd ebin
 $ erl
 1> l(ppca_soa).
 2> WebServer = ppca_soa:start().
-3> ppca_soa:start_listen(WebServer, 8080).
+3> ppca_soa:start_listen(WebServer, 2301).
 ```
 
+**Pela linha de comando**
+
+```
+$ cd ppca_soa
+$ ./start_server.sh
+
+```
 
