@@ -43,5 +43,8 @@ Linux:
 $ cd ppca_soa
 $ ./start_server.sh
 
+Windows:
+cd ppca_soa
+start_server.bat
 ```
 
