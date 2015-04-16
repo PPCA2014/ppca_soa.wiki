@@ -1,5 +1,3 @@
-#Publisher/Subscribe pattern
-
 PPCA_SOA disponibiliza um módulo chamado **ppca_event_mq.erl** para implementar o publisher/subscribe pattern. Este módulo disponibiliza as seguintes funções:
 
 1) start/0
