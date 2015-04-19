@@ -1,6 +1,6 @@
 ## Clonar o projeto github localmente
 
-
+Linux:
 ```
 $ cd ~/workspace
 $ git clone https://github.com/PPCA2014/ppca_soa.git
@@ -11,6 +11,19 @@ remote: Total 19 (delta 0), reused 0 (delta 0), pack-reused 17
 Unpacking objects: 100% (19/19), done.
 Checking connectivity... done.
 $ cd ppca_soa
+```
+
+Windows:
+```
+c:> cd workspace
+c:> git clone https://github.com/PPCA2014/ppca_soa.git
+Cloning into 'ppca_soa'...
+remote: Counting objects: 19, done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 19 (delta 0), reused 0 (delta 0), pack-reused 17
+Unpacking objects: 100% (19/19), done.
+Checking connectivity... done.
+c:> cd ppca_soa
 ```
 
 ## Instalar a ferramenta rebar (build and packaging tool for Erlang applications)
