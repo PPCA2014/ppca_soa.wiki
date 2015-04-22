@@ -1,4 +1,4 @@
-## STATUS HTTP COM OS QUAIS O SERVIDOR PPCA_SOA TERÁ DE LIDAR
+## STATUS HTTP
 
 Servidores HTTP (Hypertext Transfer Protocol) ao receberem uma requisição retornam uma resposta ao cliente que fez a solicitação. O mencionado código de resposta serve, em suma, para informar o atendimento ou não da requisição ou se a tarefa solicitada foi executada ou não. Esses códigos, que podem ser definidos como status HTTP, são divididos em 5 classes, sendo classificados de acordo com suas finalidades. 
 A RFC 2616 (Request for Comments) que descreve o protocolo HTTP 1.1 traz, dentre outras especificações para o protocolo, os códigos de Status. Apresento abaixo as distinções entre as classes de Status HTTP e alguns desses códigos de status que, mediante minha análise, convém serem usados em nosso servidor. Convém mencionar que essa não é uma descrição definitiva e imutável dos códigos, e que sugestões dos colegas quanto a acréscimos ou quanto a alguma retificação serão bem vindas.
