@@ -1,4 +1,5 @@
 % EXPLICAÇÃO DO MODULO AFILE_SERVER
+
 % Referência: Programming Erlang Software for a Concurrent World por Joe Armstrong p15-19
 
 % modulo servidor, afile_server eh um atom para identificar o modulo
