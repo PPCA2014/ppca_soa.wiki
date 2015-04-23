@@ -1,3 +1,5 @@
+% EXPLICAÇÃO DO MODULO AFILE_SERVER
+
 % modulo servidor, afile_server eh um atom para identifcar o modulo
 -module(afile_server).
 
