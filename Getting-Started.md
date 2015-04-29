@@ -61,3 +61,6 @@ cd ppca_soa
 start_server.bat
 ```
 
+## Iniciar os estudos com Erlang
+
+Uma ótima fonte de estudo é este link: https://github.com/0xAX/erlang-bookmarks/blob/master/ErlangBookmarks.md
