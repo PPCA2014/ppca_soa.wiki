@@ -113,7 +113,7 @@ Objetivo: Testar a leitura de vários parâmetros querystring de uma requisiçã
 
 curl:
 ```
-curl -vX GET "localhost:2301/aluno/?fields=nome,cpf&ano_ingresso=2015&sort=nome&analitoco=1"
+curl -vX GET "localhost:2301/aluno/?fields=nome,cpf&ano_ingresso=2015&sort=nome&analitico=1"
 ```
 
 Servidor:
@@ -127,7 +127,7 @@ Header:
         Query:  [{"fields","nome,cpf"},
                  {"ano_ingresso","2015"},
                  {"sort","nome"},
-                 {"analitoco","1"}]
+                 {"analitico","1"}]
         User-Agent:  "curl/7.38.0"
 Payload: []
 ```
