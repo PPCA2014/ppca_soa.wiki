@@ -85,3 +85,23 @@ Header:
 Payload: {"data_inicial":"01/01/2015","data_final":"30/06/2015"}
 ```
 
+## Teste 03
+
+curl:
+```
+curl -vX GET localhost:2301/aluno/100
+```
+
+Servidor:
+```
+GET /aluno/100
+Header:
+        HTTP-Version:  "HTTP/1.1"
+        Url:  "/aluno/100"
+        Accept:  "*/*"
+        Metodo:  "GET"
+        Query:  []
+        User-Agent:  "curl/7.38.0"
+Payload: []
+```
+
