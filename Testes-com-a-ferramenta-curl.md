@@ -105,3 +105,29 @@ Header:
 Payload: []
 ```
 
+## Teste 04 
+Testar a leitura dos parâmetros da query string.
+
+curl:
+```
+curl -vX GET "localhost:2301/aluno/?fields=nome,cpf&ano_ingresso=2015&sort=nome&analitoco=1"
+```
+
+Servidor:
+```
+GET /aluno/
+Header:
+        HTTP-Version:  "HTTP/1.1"
+        Url:  "/aluno/"
+        Accept:  "*/*"
+        Metodo:  "GET"
+        Query:  [{"fields","nome,cpf"},
+                 {"ano_ingresso","2015"},
+                 {"sort","nome"},
+                 {"analitoco","1"}]
+        User-Agent:  "curl/7.38.0"
+Payload: []
+```
+
+
+
