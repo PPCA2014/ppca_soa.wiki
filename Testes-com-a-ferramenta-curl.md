@@ -1,4 +1,5 @@
 ## Teste 01
+Objetivo: Enviar um JSON grande ao servidor.
 
 curl:
 ```
@@ -64,6 +65,7 @@ Payload: {"employees":[{"firstName":"John","lastName":"Doe"},{"firstName":"Anna"
 ```
 
 ## Teste 02
+Objetivo: Enviar um JSON pequeno ao servidor.
 
 curl:
 ```
@@ -86,6 +88,7 @@ Payload: {"data_inicial":"01/01/2015","data_final":"30/06/2015"}
 ```
 
 ## Teste 03
+Objetivo: Testar um requisição GET simples sem querystring
 
 curl:
 ```
@@ -106,7 +109,7 @@ Payload: []
 ```
 
 ## Teste 04 
-Testar a leitura dos parâmetros da query string.
+Objetivo: Testar a leitura de vários parâmetros querystring de uma requisição GET.
 
 curl:
 ```
