@@ -34,6 +34,7 @@ A instalação depende da plataforma (Windows ou Linux). Consulte a página 426 
 
 ```
 $ cd ppca_soa
+$ rebar get-deps
 $ rebar compile
 ```
 
