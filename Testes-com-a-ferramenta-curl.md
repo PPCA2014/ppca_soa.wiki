@@ -132,5 +132,45 @@ Header:
 Payload: []
 ```
 
+## Teste 05
+Objetivo: Testar update do nome de uma pessoa com requisição PUT
+
+curl:
+```
+curl -vX PUT localhost:2301/pessoa/123456789 -d"{\"nome\":\"Everton de Vargas Agilar\"}"
+```
+
+Servidor:
+```
+Header:
+        HTTP-Version:  "HTTP/1.1"
+        Url:  "/pessoa/123456789"
+        Accept:  "*/*"
+        Metodo:  "PUT"
+        Content-Type:  "application/x-www-form-urlencoded"
+        Content-Length:  35
+        Query:  []
+        User-Agent:  "curl/7.38.0"
+Payload: {"nome":"Everton de Vargas Agilar"}
+```
+
+## Teste 06
+Objetivo: Testar requisição POST com dados inválidos. O servidor aceita somente JSON.
+
+curl:
+```
+curl -vX GET "localhost:2301/aluno/?param1=x&param2=y&param3=k" -d"apenas um texto simples" 
+```
+
+Servidor:
+```
+{
+    "error": "415",
+    "message": "HTTP ERROR 415 - Unsupported Media Type: Tipos dados suportado: JSON"
+}
+```
+
+
+
 
 
