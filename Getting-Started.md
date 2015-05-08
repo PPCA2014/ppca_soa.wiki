@@ -14,6 +14,7 @@ $ cd ppca_soa
 ```
 
 Windows:
+(dica: incluir o caminho/path da subpasta "bin" da pasta de instalação do GIT na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle)
 ```
 c:> cd workspace
 c:> git clone https://github.com/PPCA2014/ppca_soa.git
