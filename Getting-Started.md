@@ -31,7 +31,7 @@ c:> cd ppca_soa
 
 A instalação depende da plataforma (Windows ou Linux). Consulte a página 426 do livro Programming Erlang, 2nd Edition.
 
-Para plataforma Windows, instruções para a geração do rebar podem ser encontradas em <a href="http://theburningmonk.com/2014/08/getting-started-with-rebar-on-windows/" target="_blank">http://theburningmonk.com/2014/08/getting-started-with-rebar-on-windows/</a>
+Para plataforma Windows, instruções para a geração do rebar podem ser encontradas em http://theburningmonk.com/2014/08/getting-started-with-rebar-on-windows/
 
 ## Compilando o código fonte com rebar
 
