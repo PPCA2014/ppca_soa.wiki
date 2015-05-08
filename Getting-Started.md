@@ -1,6 +1,6 @@
 ## Clonar o projeto github localmente
 
-Linux:
+<b>Linux:</b>
 ```
 $ cd ~/workspace
 $ git clone https://github.com/PPCA2014/ppca_soa.git
@@ -13,7 +13,7 @@ Checking connectivity... done.
 $ cd ppca_soa
 ```
 
-Windows:<br>
+<b>Windows:</br><br>
 (dica: incluir o caminho/path da subpasta "bin" da pasta de instalação do GIT na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle)
 ```
 c:> cd workspace
