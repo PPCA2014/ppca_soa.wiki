@@ -13,7 +13,7 @@ Checking connectivity... done.
 $ cd ppca_soa
 ```
 
-<b>Windows:</br><br>
+<b>Windows:</b><br>
 (dica: incluir o caminho/path da subpasta "bin" da pasta de instalação do GIT na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle)
 ```
 c:> cd workspace
