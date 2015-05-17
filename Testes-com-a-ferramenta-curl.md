@@ -1,3 +1,10 @@
+**Testes realizados no Ubuntu 15.04**
+
+**Versão curl:** curl 7.38.0 (x86_64-pc-linux-gnu)
+
+***
+
+
 ## Teste 01
 Objetivo: Enviar um JSON grande ao servidor através de uma requisição POST.
 
