@@ -4,7 +4,7 @@
 * Responses são gerados somente no formato JSON
 
 
-### Serviço helloworld_service
+### 1. Serviço helloworld_service
 
 ***
 
@@ -34,7 +34,7 @@ looking for service.
  URL. [{"/hello_world","helloworld_service:execute"}]
 ```
 
-### Serviço info_service
+### 2. Serviço info_service
 
 ***
 
@@ -64,4 +64,68 @@ Header:
         User-Agent:  "curl/7.38.0"
 looking for service.
  URL. [{"/hello_world","helloworld_service:execute"}]
+```
+
+
+### 3. Serviço lista catálogo
+
+***
+
+**URL:** /catalogo
+
+**Objetivo:** Lista os serviços disponíveis
+
+**Método:** GET
+
+curl:
+```
+{
+    "async": "true",
+    "comment": "Listagem dos formandos por ano/semestre",
+    "owner": "SIGRA",
+    "params": [
+        {
+            "tipo": [
+                "sintetico",
+                "analitico"
+            ]
+        }
+    ],
+    "querystring": [
+        {
+            "comment": "Ano de pesquisa",
+            "name": "ano",
+            "type": "year"
+        },
+        {
+            "comment": "Semestre de pesquisa",
+            "name": "semestre",
+            "type": "int"
+        }
+    ],
+    "type": "GET",
+    "url": "/aluno/lista_formandos/tipo/",
+    "url_callback": "/imprime_retorno_tela",
+    "version": "1"
+}
+```
+
+Servidor:
+```
+GET /catalogo
+Header:
+        Cookie:  "csrftoken=vagXVBuIXZgjeY0vJMwX0jbOXVeCJzXx; JSESSIONIDSSO=zb1Ct9UvqqJvpEPUBP3YoYW6"
+        Cache-Control:  "max-age=0"
+        DNT:  "1"
+        HTTP-Version:  "HTTP/1.1"
+        Url:  "/catalogo"
+        Accept:  "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8"
+        Metodo:  "GET"
+        Accept-Encoding:  "gzip, deflate, sdch"
+        Accept-Language:  "pt-BR,pt;q=0.8,en-US;q=0.6,en;q=0.4"
+        Query:  []
+        User-Agent:  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36"
+        Connection:  "keep-alive"
+looking for service.
+ URL. [{"/catalogo","ppca_route:lista_catalogo"}]
 ```
