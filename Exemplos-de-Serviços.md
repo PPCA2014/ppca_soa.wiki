@@ -49,7 +49,7 @@ looking for service.
 curl:
 ```
 curl -X GET localhost:2301/
-{"Its works!!!"}
+{"message": "It works!!!"}
 ```
 
 Servidor:
