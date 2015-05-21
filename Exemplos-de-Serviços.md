@@ -1,5 +1,4 @@
-
-* Versão curl:** curl 7.38.0 (x86_64-pc-linux-gnu)
+* Versão curl: curl 7.38.0 (x86_64-pc-linux-gnu)
 * Servidor aceita somente payload no formato JSON
 * Responses são gerados somente no formato JSON
 
