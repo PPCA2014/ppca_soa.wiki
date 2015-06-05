@@ -58,7 +58,9 @@ $ erl
 2> WebServer = ppca_soa:start(2301).
 ```
 
-**Pela linha de comando**
+Obs.: Usar manualmente o erl é propenso a erros pois o caminho das libs não estará configurado.
+
+**Pela linha de comando (RECOMENDADO)**
 
 ```
 Linux:
