@@ -14,7 +14,6 @@ $ cd ppca_soa
 ```
 
 <b>Windows:</b><br>
-(dica: incluir o caminho/path da subpasta "bin" da pasta de instalação do GIT na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle)
 ```
 c:> cd workspace
 c:> git clone https://github.com/PPCA2014/ppca_soa.git
@@ -26,6 +25,7 @@ Unpacking objects: 100% (19/19), done.
 Checking connectivity... done.
 c:> cd ppca_soa
 ```
+Obs.: Incluir o caminho/path da pasta "bin" da pasta de instalação do GIT na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle.
 
 ## Instalar a ferramenta rebar (build and packaging tool for Erlang applications)
 
@@ -33,7 +33,9 @@ A instalação depende da plataforma (Windows ou Linux). Consulte a página 426 
 
 Para plataforma Windows, instruções para a geração do rebar podem ser encontradas em http://theburningmonk.com/2014/08/getting-started-with-rebar-on-windows/
 
-Obs.: É muito importante que esta ferramenta seja instalada pois fazer as compilações e gerenciar as dependências manualmente pode ser propenso a erros.
+Obs 1.: É muito importante que esta ferramenta seja instalada pois fazer as compilações e gerenciar as dependências manualmente pode ser propenso a erros.
+
+Obs 2.: Incluir o caminho/path da pasta "bin" da pasta de instalação do rebar na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle.
 
 
 ## Compilando o código fonte com rebar
