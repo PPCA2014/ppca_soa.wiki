@@ -33,7 +33,7 @@ Unpacking objects: 100% (19/19), done.
 Checking connectivity... done.
 c:> cd ppca_soa
 ```
-Obs.: Incluir o caminho/path da pasta "bin" da pasta de instalação do GIT na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle.
+Obs.: Incluir o caminho/path da pasta "bin" da pasta de instalação do GIT na variável de ambiente 'PATH' do Windows através do Painel de Controle.
 
 ## Instalar a ferramenta rebar (build and packaging tool for Erlang applications)
 
@@ -43,7 +43,7 @@ Para plataforma Windows, instruções para a geração do rebar podem ser encont
 
 Obs 1.: É muito importante que esta ferramenta seja instalada pois fazer as compilações e gerenciar as dependências manualmente pode ser propenso a erros.
 
-Obs 2.: Incluir o caminho/path da pasta "bin" da pasta de instalação do rebar na variável de ambiente/variável de usuário 'PATH' do Windows, através do Painel de Controle.
+Obs 2.: Incluir o caminho/path da pasta "bin" da pasta de instalação do rebar na variável de ambiente 'PATH' do Windows através do Painel de Controle.
 
 
 ## Compilando o código fonte com rebar
