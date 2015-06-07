@@ -1,3 +1,11 @@
+Antes de seguir as instruções deste tutorial, é necessário instalar os seguintes softwares:
+
+a) Erlang, versão OTP 17 ou superior, disponível em http://www.erlang.org/download.html;
+
+b) Git, disponível em https://git-scm.com/downloads.
+
+***
+
 ## Clonar o projeto github localmente
 
 <b>Linux:</b>
